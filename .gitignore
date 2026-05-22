@@ -1,0 +1,13 @@
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.pid
+
+# Python
+*.so
+.Python
+venv/
+env/
+.venv/
